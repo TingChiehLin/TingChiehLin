@@ -84,7 +84,7 @@ Connect with me to discuss opportunities, projects, or collaborations across AI,
 [![Behance](https://img.shields.io/badge/Behance-0054F7?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/jaylinxr)
 [![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white)](https://devpost.com/cooloojayoo)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@jaylinxr)
-[![Little Life Anime](https://img.shields.io/badge/Little%20Life%20Anime-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/littlelife.anime)
+[![legendsunsheathed](https://img.shields.io/badge/legendsunsheathed-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/legendsunsheathed/)
 
 ## 🧑🏼‍🏫 Mentoring
 
