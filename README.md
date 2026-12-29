@@ -74,7 +74,6 @@ Explore my development work, design projects, and creative storytelling.
 - [Personal Website](https://tingchiehlin.com/)
 - [Design Portfolio](https://www.behance.net/jaylinxr)
 - [Devpost](https://devpost.com/cooloojayoo)
-- [Little Life Anime Stories](https://youtube.com/@littlelifeanimestories?si=Ac7Mn0kqWQ4xA-Av)
 
 ## 📬 Contact Me
 
