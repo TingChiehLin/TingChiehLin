@@ -35,6 +35,7 @@ A full-stack project centred on product feedback.
 
 ### AI, Data & Automation
 
+- [CreatorLens](https://github.com/TingChiehLin/creator-lens-agent) (in progress)
 - [AgentsVille Trip Planner](https://github.com/TingChiehLin/agentsville_planner)
 - [Breed Image Classifier](https://github.com/TingChiehLin/image_classifier_breed)
 
